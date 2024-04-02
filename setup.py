@@ -8,7 +8,7 @@ setuptools.setup(
     version='0.2',
     author='Gramkraxor',
     author_email='gram@krax.dev',
-    url='https://github.com/gramkraxor/pyquine',
+    url='https://codeberg.org/gramkraxor/pyquine',
     description='The best `import quine`',
     long_description=long_description,
     long_description_content_type='text/markdown',
