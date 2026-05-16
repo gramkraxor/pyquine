@@ -11,9 +11,9 @@ authors = [
 description = "The best `import quine`"
 readme = "README.md"
 keywords = ["quine"]
-license = {text = "Unlicense"}
+license = "Unlicense"
+license-files = ["UNLICENSE"]
 classifiers=[
-    "License :: OSI Approved :: The Unlicense (Unlicense)",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
 ]
